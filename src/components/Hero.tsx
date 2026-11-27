@@ -28,19 +28,19 @@ const Hero = () => {
   return (
     <section className={styles.hero} ref={containerRef}>
       <div className={styles.eyebrow} data-animate>
-        Senior Flutter Engineer · 5+ Years
+        Full-Stack Engineer · 5+ Years
       </div>
 
       <h1 className={styles.heading} data-animate>
-        Building apps<br />
-        that <em>scale</em> &amp;<br />
-        perform.
+        Software for<br />
+        the <em>factory</em> floor<br />
+        and beyond.
       </h1>
 
       <p className={styles.subheading} data-animate>
-        Cross-platform mobile engineer specialising in Flutter, clean architecture,
-        and real-time systems shipping production apps across healthcare, fintech,
-        e-commerce, and enterprise.
+        I build tools that help factory teams schedule shifts, balance production lines,
+        and respond to machine alerts. My work also spans Vue and Nuxt web apps
+        and Flutter apps for healthcare and commerce.
       </p>
 
       <div className={styles.actions} data-animate>
@@ -83,7 +83,7 @@ const Hero = () => {
         </div>
         <div className={styles.divider} />
         <div className={styles.stat}>
-          <span className={styles.statNum}>2</span>
+          <span className={styles.statNum}>Web &amp; mobile</span>
           <span className={styles.statLabel}>Platforms</span>
         </div>
       </div>

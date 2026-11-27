@@ -43,6 +43,9 @@ const Education = () => {
               English <span className={styles.langLevel}>C2</span>
             </span>
             <span className={styles.langTag}>
+              Dutch <span className={styles.langLevel}>B1</span>
+            </span>
+            <span className={styles.langTag}>
               German <span className={styles.langLevel}>A2</span>
             </span>
           </div>

@@ -4,8 +4,20 @@ import styles from '../styles/Experience.module.css';
 
 const experiences = [
   {
+    role: 'Full-Stack Developer',
+    company: 'MOSTRO.xyz',
+    companyUrl: 'https://MOSTRO.xyz',
+    location: 'Remote',
+    period: 'Jul 2026 – Present',
+    bullets: [
+      'Leading the migration from React and Next.js to Vue 3 and Nuxt 3. The public site and signed-in app share a UI library in a pnpm monorepo.',
+      'Built shared sign-in and session handling, integrated Openfort wallet authentication, and added English and French localisation.',
+      'Contribute to NestJS REST APIs and review changes with the CTO in GitLab.',
+    ],
+  },
+  {
     role: 'Contract Software Engineer',
-    company: 'aeriez',
+    company: 'aeriez / P41',
     companyUrl: 'https://aeriez.com/',
     location: 'Remote',
     period: 'Dec 2025 – Present',
@@ -14,7 +26,7 @@ const experiences = [
       'Built secure real-time notification systems using RabbitMQ and MQTT for critical machine alerts.',
       'Implemented offline-first mobile workflows and encrypted local data handling for restricted industrial environments.',
       'Integrated AI-powered image validation workflows using YOLO TFLite models for industrial quality inspection.',
-      'Collaborated with Angular and .NET backend systems for operational monitoring infrastructure.',
+      'Built the Angular and .NET factory operations platform, including monitoring dashboards and server-side reporting.',
     ],
   },
   {
@@ -24,19 +36,19 @@ const experiences = [
     location: 'Remote',
     period: 'Nov 2025 – Dec 2025',
     bullets: [
-      'Built reusable, optimised UI components with React Native (Expo) for a music creator monetisation platform on the Sallona blockchain.',
+      'Built reusable, optimised UI components with React Native (Expo) for a music creator monetisation platform on the blockchain.',
       'Contributed to responsive web interfaces using React.js, Next.js, and Tailwind CSS.',
       'Wrote unit tests with Jest achieving 90%+ code coverage.',
     ],
   },
   {
-    role: 'Flutter Engineer (Independent)',
+    role: 'Full-Stack Engineer (Independent)',
     company: 'Self-Employed',
     location: 'Remote',
     period: 'Feb 2020 – Present',
     bullets: [
-      'Designed, developed, and deployed 10+ Flutter production applications independently.',
-      'Built scalable cross-platform applications across healthcare, e-commerce, and service marketplace domains.',
+      'Delivered 10+ production applications, including Flutter apps for healthcare and commerce.',
+      'Designed APIs and databases with .NET, Node.js, Flask, and PostgreSQL, and maintained the applications after deployment.',
       'Implemented Firebase Authentication, push notifications, payment systems, deep linking, and real-time communication.',
       'Published and maintained production applications on Google Play and Apple App Store.',
       'Developed scalable Flutter architectures using BLoC, Clean Architecture, and REST API integrations.',

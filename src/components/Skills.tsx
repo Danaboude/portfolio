@@ -8,6 +8,10 @@ const skillsData = [
     pills: ['Flutter', 'Dart', 'BLoC', 'Cubit', 'GetX', 'Kotlin', 'React Native (Expo)'],
   },
   {
+    name: 'Web Development',
+    pills: ['TypeScript', 'Angular', 'Vue 3', 'Nuxt 3', 'React', 'Next.js', 'Tailwind CSS'],
+  },
+  {
     name: 'Mobile Features',
     pills: ['Firebase Auth', 'FCM', 'Google Login', 'Apple Login', 'Push Notifications', 'Payment Gateway', 'Deep Linking', 'Offline Storage', 'Background Services'],
   },
@@ -16,12 +20,16 @@ const skillsData = [
     pills: ['Clean Architecture', 'Repository Pattern', 'Modular Architecture', 'State Management', 'REST API Integration'],
   },
   {
+    name: 'Real-Time Messaging',
+    pills: ['RabbitMQ', 'MQTT', 'WebSockets', 'Socket.IO'],
+  },
+  {
     name: 'Database',
     pills: ['Firebase Firestore', 'PostgreSQL', 'MongoDB', 'MySQL', 'SQL Server', 'SQLite'],
   },
   {
     name: 'Backend & APIs',
-    pills: ['.NET Core', 'Node.js', 'Python Flask', 'REST APIs', 'GraphQL'],
+    pills: ['.NET Core', 'Node.js', 'Express', 'NestJS', 'Python Flask', 'REST APIs', 'GraphQL'],
   },
   {
     name: 'DevOps & Tools',

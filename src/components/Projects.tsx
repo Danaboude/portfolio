@@ -6,10 +6,36 @@ import styles from '../styles/Projects.module.css';
 
 const projectsData = [
   {
+    label: 'Manufacturing · Workforce scheduling',
+    name: 'P41 TeamPlanner',
+    description: 'Helps planners assign work by matching job requirements with employee skills, weekly schedules, and absences. Each edit to the skills matrix saves independently so planners can update different entries at the same time.',
+    tags: ['Angular', 'Tailwind CSS', 'PostgreSQL', 'JWT'],
+  },
+  {
+    label: 'Manufacturing · Production engineering',
+    name: 'Exal',
+    description: 'Engineers use Exal to measure tasks, balance work across a production line, and estimate costs. Python import tools bring legacy Excel studies into PostgreSQL so teams can keep working with their historical measurements.',
+    tags: ['Angular', 'Express', 'Prisma', 'PostgreSQL', 'Python', 'Azure MSAL'],
+  },
+  {
     label: 'Enterprise · Flutter · AI',
     name: 'Industrial Inspection Platform',
     description: 'Offline-first Flutter application for industrial image capture and quality validation. Integrated YOLO TFLite AI models achieving sub-150ms defect detection inference with automated batch processing.',
     tags: ['Flutter', 'Dart', 'Hive', 'BLoC', 'TFLite', 'Clean Architecture'],
+  },
+  {
+    label: 'Web · Operations',
+    name: 'Time Study Planner',
+    description: 'A Gantt scheduling tool for deciding the order of work in a time study. Planners can arrange tasks themselves or use AI assistance to build a schedule.',
+    tags: ['Angular', 'Supabase', 'Vercel'],
+  },
+  {
+    label: 'Web · Accounting',
+    name: 'Invoice Manager',
+    description: 'An Angular workspace for entering invoices, filtering records, and reviewing summary figures. A TypeScript API handles invoice records and imports.',
+    tags: ['Angular', 'TypeScript', 'REST APIs'],
+    link: 'https://github.com/Danaboude/accounting-system',
+    linkLabel: 'View source',
   },
   {
     label: 'Healthcare · Flutter',
@@ -154,7 +180,7 @@ const Projects = () => {
               {p.link && (
                 <div className={styles.cardFooter}>
                   <a href={p.link} target="_blank" rel="noopener noreferrer" className={styles.visitLink}>
-                    View live ↗
+                    {p.linkLabel ?? 'View live'} ↗
                   </a>
                 </div>
               )}
