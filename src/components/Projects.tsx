@@ -92,7 +92,7 @@ const Carousel: React.FC<CarouselProps> = ({ images, onImageClick }) => {
   useEffect(() => {
     if (trackRef.current) {
       const img = trackRef.current.children[idx] as HTMLElement;
-      img?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+      if (img) trackRef.current.scrollTo({ left: img.offsetLeft, behavior: 'smooth' });
     }
   }, [idx]);
 

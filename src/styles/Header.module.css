@@ -77,7 +77,7 @@
     padding: 1rem;
   }
 
-  .nav a:not(.ctaLink) {
-    display: none;
-  }
+  .header { border-radius: 1rem; flex-wrap: wrap; gap: .35rem; padding: .5rem .75rem; }
+  .nav { flex-wrap: wrap; gap: .1rem; }
+  .nav a, .nav .ctaLink { font-size: .82rem !important; padding: .45rem !important; }
 }

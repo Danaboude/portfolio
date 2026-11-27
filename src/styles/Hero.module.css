@@ -1,9 +1,9 @@
 .hero {
-  min-height: 100dvh;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 10rem 2rem 6rem;
+  padding: 9rem 2rem 3rem;
   max-width: 1200px;
   margin: 0 auto;
   position: relative;
@@ -69,7 +69,7 @@
   align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
-  margin-bottom: 5rem;
+  margin-bottom: 2rem;
 }
 
 .primaryBtn {
@@ -178,4 +178,13 @@
   .divider {
     display: none;
   }
+}
+
+@media (min-width: 960px) {
+  .hero { display: grid; grid-template-columns: 1.4fr 1fr; column-gap: 4rem; align-items: center; }
+  .eyebrow, .stats { grid-column: 1 / -1; }
+  .heading { grid-row: span 2; font-size: clamp(3.6rem, 5.8vw, 5.5rem); }
+  .subheading { align-self: end; margin-bottom: 1.5rem; }
+  .actions { align-self: start; gap: .6rem; }
+  .stats { border-top: 1px solid var(--border-hover); padding-top: 1.6rem; margin-top: 2rem; }
 }

@@ -1,11 +1,11 @@
 .experience {
-  padding: 8rem 2rem;
+  padding: clamp(4rem, 6vw, 6rem) 2rem;
   max-width: 1200px;
   margin: 0 auto;
 }
 
 .header {
-  margin-bottom: 4rem;
+  margin-bottom: 2.5rem;
 }
 
 .eyebrow {
@@ -69,7 +69,7 @@
 }
 
 .role {
-  font-size: 1.2rem;
+  font-size: 1.45rem;
   font-weight: 700;
   color: var(--text-primary);
   letter-spacing: -0.02em;
@@ -86,7 +86,7 @@
 }
 
 .company {
-  font-size: 0.9rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--accent);
   margin-bottom: 1rem;
@@ -100,7 +100,7 @@
 }
 
 .bullets li {
-  font-size: 0.9rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
   line-height: 1.6;
   padding-left: 1.25rem;
@@ -131,7 +131,7 @@
 
 @media (max-width: 768px) {
   .experience {
-    padding: 5rem 1.25rem;
+    padding: 3.5rem 1.25rem;
   }
 
   .card {

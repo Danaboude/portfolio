@@ -5,8 +5,8 @@
   --bg-secondary: #F0EEE9;
   --surface: #FFFFFF;
   --text-primary: #0D0D0D;
-  --text-secondary: #6B6B6B;
-  --text-tertiary: #9CA3AF;
+  --text-secondary: #454d59;
+  --text-tertiary: #546074;
   --accent: #1D4ED8;
   --accent-hover: #1E40AF;
   --accent-light: #EFF6FF;
@@ -18,7 +18,7 @@
   --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.10);
   --radius-sm: 12px;
   --radius-md: 20px;
-  --radius-lg: 28px;
+  --radius-lg: 16px;
   --radius-xl: 36px;
 }
 
@@ -52,3 +52,6 @@ a {
   background: var(--accent);
   color: white;
 }
+
+section[id] { scroll-margin-top: 6rem; }
+:focus-visible { outline: 3px solid #4577dc; outline-offset: 3px; }
