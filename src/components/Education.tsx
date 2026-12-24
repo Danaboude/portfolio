@@ -31,8 +31,8 @@ const Education = () => {
         </div>
 
         <div className={styles.card} ref={cardRef}>
-          <p className={styles.degree}>Bachelor in Information Technology</p>
-          <p className={styles.school}>HPU — Hama Private University, Syria</p>
+          <p className={styles.degree}>Bachelor in Information Technology Engineering</p>
+          <p className={styles.school}>Al-Hawash Private University, Homs, Syria</p>
           <p className={styles.period}>Sep 2019 – Feb 2024</p>
 
           <div className={styles.langs}>

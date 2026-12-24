@@ -4,36 +4,36 @@ import styles from '../styles/Skills.module.css';
 
 const skillsData = [
   {
-    name: 'Mobile Development',
-    pills: ['Flutter', 'Dart', 'BLoC', 'Cubit', 'GetX', 'Kotlin', 'React Native (Expo)'],
+    name: 'Languages',
+    pills: ['TypeScript', 'JavaScript', 'SQL', 'Python', 'C#', 'Dart'],
   },
   {
-    name: 'Web Development',
-    pills: ['TypeScript', 'Angular', 'Vue 3', 'Nuxt 3', 'React', 'Next.js', 'Tailwind CSS'],
+    name: 'Front End',
+    pills: ['Angular', 'Vue 3', 'Nuxt', 'React', 'Next.js', 'RxJS', 'Tailwind CSS', 'PrimeVue'],
   },
   {
-    name: 'Mobile Features',
-    pills: ['Firebase Auth', 'FCM', 'Google Login', 'Apple Login', 'Push Notifications', 'Payment Gateway', 'Deep Linking', 'Offline Storage', 'Background Services'],
+    name: 'Back End',
+    pills: ['Node.js', 'Express', 'NestJS', '.NET', 'REST APIs', 'Serverless functions', 'Socket.io', 'RabbitMQ', 'MQTT'],
   },
   {
-    name: 'Architecture & Patterns',
-    pills: ['Clean Architecture', 'Repository Pattern', 'Modular Architecture', 'State Management', 'REST API Integration'],
+    name: 'AI & Integrations',
+    pills: ['Model Context Protocol (MCP)', 'OAuth 2.0', 'JWT', 'Microsoft sign-in (MSAL)', 'Openfort', 'MoonPay', 'Sumsub'],
   },
   {
-    name: 'Real-Time Messaging',
-    pills: ['RabbitMQ', 'MQTT', 'WebSockets', 'Socket.IO'],
+    name: 'Databases',
+    pills: ['PostgreSQL', 'SQL Server', 'SQLite', 'MongoDB', 'Prisma', 'Drizzle'],
   },
   {
-    name: 'Database',
-    pills: ['Firebase Firestore', 'PostgreSQL', 'MongoDB', 'MySQL', 'SQL Server', 'SQLite'],
+    name: 'Desktop & Mobile',
+    pills: ['Electron', 'React Native (Expo)', 'Flutter', 'BLoC', 'Firebase', 'Offline storage'],
   },
   {
-    name: 'Backend & APIs',
-    pills: ['.NET Core', 'Node.js', 'Express', 'NestJS', 'Python Flask', 'REST APIs', 'GraphQL'],
+    name: 'Cloud & DevOps',
+    pills: ['Azure', 'Azure DevOps', 'Vercel', 'Netlify', 'Docker', 'GitHub Actions', 'GitLab CI', 'Nginx'],
   },
   {
-    name: 'DevOps & Tools',
-    pills: ['Git', 'GitHub Actions', 'CI/CD', 'Docker', 'AWS', 'Figma', 'Postman'],
+    name: 'Testing',
+    pills: ['Vitest', 'Jest', 'Playwright'],
   },
 ];
 

@@ -28,19 +28,19 @@ const Hero = () => {
   return (
     <section className={styles.hero} ref={containerRef}>
       <div className={styles.eyebrow} data-animate>
-        Full-Stack Engineer · 5+ Years
+        Full-Stack Engineer · AI &amp; MCP
       </div>
 
       <h1 className={styles.heading} data-animate>
-        Software for<br />
-        the <em>factory</em> floor<br />
-        and beyond.
+        Software that<br />
+        <em>businesses</em> run<br />
+        on every day.
       </h1>
 
       <p className={styles.subheading} data-animate>
-        I build tools that help factory teams schedule shifts, balance production lines,
-        and respond to machine alerts. My work also spans Vue and Nuxt web apps
-        and Flutter apps for healthcare and commerce.
+        I build web, desktop and mobile products in TypeScript, from factory planning tools
+        to a point-of-sale system used daily in five stores. I also build MCP servers that
+        let AI assistants work with live business data.
       </p>
 
       <div className={styles.actions} data-animate>
@@ -73,18 +73,18 @@ const Hero = () => {
         </div>
         <div className={styles.divider} />
         <div className={styles.stat}>
-          <span className={styles.statNum}>5+</span>
-          <span className={styles.statLabel}>Years Experience</span>
+          <span className={styles.statNum}>5</span>
+          <span className={styles.statLabel}>Stores on Wiket POS</span>
         </div>
         <div className={styles.divider} />
         <div className={styles.stat}>
-          <span className={styles.statNum}>3</span>
-          <span className={styles.statLabel}>Companies</span>
+          <span className={styles.statNum}>2</span>
+          <span className={styles.statLabel}>MCP Servers Built</span>
         </div>
         <div className={styles.divider} />
         <div className={styles.stat}>
-          <span className={styles.statNum}>Web &amp; mobile</span>
-          <span className={styles.statLabel}>Platforms</span>
+          <span className={styles.statNum}>2020</span>
+          <span className={styles.statLabel}>Building Since</span>
         </div>
       </div>
     </section>

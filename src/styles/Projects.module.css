@@ -255,4 +255,4 @@
   .card { padding: 1.35rem; }
 }
 
-.card:first-child { background: #192d48; --text-primary: #fafaff; --text-secondary: #e1e9f3; --text-tertiary: #c3d5ed; --bg-secondary: #263d59; --border: #536883; }
+.card:first-child { background: #192d48; --accent: #a9c7ff; --text-primary: #fafaff; --text-secondary: #e1e9f3; --text-tertiary: #c3d5ed; --bg-secondary: #263d59; --border: #536883; }

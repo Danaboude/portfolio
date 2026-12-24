@@ -43,8 +43,8 @@ const Contact = () => {
           <a href="https://github.com/danaboude" target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
             GitHub
           </a>
-          <a href="tel:+12687327344" className={styles.contactLink}>
-            +1 268 732 7344
+          <a href="tel:+12687862637" className={styles.contactLink}>
+            +1 268 786 2637
           </a>
         </div>
 
